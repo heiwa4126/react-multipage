@@ -25,22 +25,22 @@ React(+Vite) だけで本当のマルチページのサイトを作る例。
 
 ## 開発
 
-Vite の普通。pnpm でなくても npm でも Bun でも OK。
+vp 1.7。
 
 ```bash
-pnpm i
-pnpm dev
-pnpm run build & pnpm preview
+vp i
+vp dev
+vp build && vp preview
 ```
 
 ## 404 ページのメモ
 
 404 ページなどは、配置する環境に左右される。それはしょうがない。
 
-`pnpm dev` または `pnpm build && pnpm preview` だと、存在しないページは index.html になる。
+`vp dev`または`vp build && vp preview`だと、存在しないページは index.html になる。
 
 実際に配置した場合に近い
-`pnpm build && http-server dev/` だと存在しないページは 404.html になる。
+`vp build && http-server dev/`だと存在しないページは 404.html になる。
 
 あといま 404.html が CSS やコードの共有用に JSX になってるけど、
 これ純粋に public/404.html でもいいのでは。
