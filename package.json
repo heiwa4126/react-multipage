@@ -8,10 +8,11 @@
     "build": "tsc -b && vp build",
     "preview": "vp preview",
     "preinstall": "pnpm audit",
-    "format": "vp fmt",
-    "lint": "vp lint",
-    "check": "vp fmt && vp lint --fix",
-    "prepare": "vp config"
+    "format": "oxfmt",
+    "lint": "oxlint",
+    "check": "oxfmt && oxlint --fix",
+    "prepare": "vp config",
+    "lint-tsc": "tsc --noEmit"
   },
   "dependencies": {
     "jotai": "^3.0.2",
